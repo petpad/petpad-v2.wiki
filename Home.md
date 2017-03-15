@@ -1,1 +1,10 @@
-Welcome to the petpad-v2 wiki!
+# Требования
+
+* Nginx
+* PHP 7 (FPM)
+  * CURL
+  * JSON
+  * PgSQL
+  * OpCache
+  * APCu
+* PostgreSQL 9.6
