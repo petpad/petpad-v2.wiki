@@ -11,9 +11,9 @@
   * APCu
 * PostgreSQL 9.6
 
-## Настройка php
+## Настройка PHP
 
-### Настройка APCu
+### APCu
 
     extension=apcu.so
     apc.enabled=1
