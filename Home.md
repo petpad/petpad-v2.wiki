@@ -9,6 +9,7 @@
   * PgSQL
   * OpCache
   * APCu
+* Redis
 * PostgreSQL 9.6
 
 ## Настройка PHP
